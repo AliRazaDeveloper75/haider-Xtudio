@@ -335,6 +335,13 @@ nav ul li a:hover::after {
   overflow: hidden;
   height: 250px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  background-color: blue;
+}
+.portfolio-header{
+    text-align: center;
+    color: white;
+    padding: 10px 10px;
 }
 
 .portfolio-item img {
